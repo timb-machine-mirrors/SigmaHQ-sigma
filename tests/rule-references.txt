@@ -4113,3 +4113,13 @@ https://twitter.com/th3_protoCOL/status/1480621526764322817
 https://www.splunk.com/en_us/blog/security/inno-setup-malware-redline-stealer-campaign.html
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/schtasks-create
 https://gtfobins.github.io/gtfobins/nawk/#shell
+https://outpost24.com/blog/crushftp-auth-bypass-vulnerability/
+https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/send-mailmessage?view=powershell-7.4
+https://x.com/NullSecurityX/status/1937444064867029179
+https://twitter.com/Kostastsale/status/1480716528421011458
+https://www.spamhaus.org/reputation-statistics/cctlds/domains/
+https://learn.microsoft.com/en-us/entra/architecture/security-operations-user-accounts#monitoring-for-successful-unusual-sign-ins
+https://twitter.com/standa_t/status/1808868985678803222
+https://www.zscaler.fr/blogs/security-research/threat-actors-exploit-cve-2017-11882-deliver-agent-tesla
+https://www.nextron-systems.com/2024/03/22/unveiling-kamikakabot-malware-analysis/
+https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/bcdedit--set
